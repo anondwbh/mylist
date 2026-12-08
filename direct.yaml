@@ -17,6 +17,7 @@ payload:
   - DOMAIN-KEYWORD,antbank
   - DOMAIN-KEYWORD,fusionbank
   - DOMAIN-KEYWORD,welab
+  - DOMAIN-KEYWORD,shacombank
   - DOMAIN-KEYWORD,maybank2u
   - DOMAIN-SUFFIX,ifastgb.com
   - DOMAIN-SUFFIX,interactivebrokers.com
