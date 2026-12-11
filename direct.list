@@ -22,7 +22,7 @@ DOMAIN-SUFFIX,ifastgb.com
 DOMAIN-SUFFIX,interactivebrokers.com
 DOMAIN-SUFFIX,ibkr.com
 DOMAIN-SUFFIX,ibllc.com
-DOMAIN-KEYWORD,schwab
+# DOMAIN-KEYWORD,schwab
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-KEYWORD,fsmone
 DOMAIN-KEYWORD,fundsupermart
@@ -65,7 +65,6 @@ DOMAIN-SUFFIX,smart.com.ph
 DOMAIN-KEYWORD,cmlink
 DOMAIN-SUFFIX,kyivstar.ua
 DOMAIN-KEYWORD,voxi.co.uk
-DOMAIN-SUFFIX,wcl-law.com
 DOMAIN,ruleset-mirror.skk.moe
 DOMAIN-KEYWORD,yollacall
 IP-CIDR,162.14.0.0/18,no-resolve
