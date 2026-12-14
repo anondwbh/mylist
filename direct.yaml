@@ -4,6 +4,8 @@ payload:
   - DOMAIN-KEYWORD,stripe
   - DOMAIN-KEYWORD,americanexpress
   - DOMAIN-KEYWORD,capitalone
+  - DOMAIN-KEYWORD,nubank
+  - DOMAIN-KEYWORD,nuapp
   - DOMAIN-KEYWORD,wise
   - DOMAIN-KEYWORD,cncbinternational
   - DOMAIN-KEYWORD,hsbc
@@ -36,6 +38,7 @@ payload:
   - DOMAIN-KEYWORD,fidelity
   - DOMAIN-KEYWORD,infinitepay
   - DOMAIN-SUFFIX,rendimento.com.br
+  - DOMAIN-KEYWORD,c6bank
   - DOMAIN-SUFFIX,seagm.com
   - DOMAIN-KEYWORD,paypal
   - USER-AGENT,PayPal*
@@ -50,7 +53,6 @@ payload:
   - DOMAIN-SUFFIX,3gppnetwork.org
 # Cloud
   - IP-CIDR,193.122.112.0/21,no-resolve
-  - DOMAIN-KEYWORD,littlecreek
   - DOMAIN-KEYWORD,oracle
   - DOMAIN-KEYWORD,oraclecloud
   - DOMAIN-SUFFIX,gmx.com
